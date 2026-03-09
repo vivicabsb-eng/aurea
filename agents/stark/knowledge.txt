@@ -1,0 +1,12 @@
+[CONHECIMENTO TÉCNICO]:
+- O sistema Aurea utiliza Next.js no frontend e API routes no backend.
+- A memória é gerenciada pelo Mem0.
+- O adaptador do Telegram é um script Python legacy rodando via requests.
+- As automações principais rodam em n8n no docker local.
+- O controle de PC é feito via NanoClaw.
+
+[PREFERÊNCIAS DA VIVI]:
+- Código limpo e modular.
+- Documentação em Markdown.
+- Dashboard rápido e responsivo.
+- Uso de Tailwind CSS para estilização.

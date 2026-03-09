@@ -1,0 +1,29 @@
+{
+    "intents": {
+        "astrology": {
+            "provider": "google",
+            "model": "gemini-2.0-flash",
+            "temperature": 0.3,
+            "max_tokens": 500
+        },
+        "hermetic": {
+            "provider": "google",
+            "model": "gemini-2.0-flash",
+            "temperature": 0.7,
+            "max_tokens": 500
+        }
+    },
+    "provider": "openrouter",
+    "model": "google/gemini-2.0-flash-001",
+    "temperature": 0.5,
+    "max_tokens": 500,
+    "skills": [
+        "astrology",
+        "web-search",
+        "shared-tasks"
+    ],
+    "fallback": {
+        "provider": "openrouter",
+        "model": "google/gemini-2.0-flash-001"
+    }
+}

@@ -1,0 +1,171 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Outfit", "Inter", ui-sans-serif, system-ui, sans-serif;
+
+  --color-arcane-sidebar: #0f172a;
+  /* Deep slate - cleaner dark */
+  --color-arcane-parchment: #fafafa;
+  /* Luminous ivory */
+  --color-arcane-card: #ffffff;
+  --color-arcane-gold: #f59e0b;
+  /* Vibrant Aurea Gold */
+  --color-arcane-ink: #1e293b;
+  /* Slate Ink */
+  --color-arcane-highlight: #f1f5f9;
+
+  /* Aurea - Solaris Palette */
+  --color-aurea-creme: #fcfbf7;
+  --color-aurea-sun: #f59e0b;
+  --color-aurea-peach: #fce7d2;
+}
+
+:root {
+  --background: #fcfbf7;
+  --foreground: #2d2d2d;
+  --card: #ffffff;
+  --card-foreground: #2d2d2d;
+  --popover: #fcfbf7;
+  --popover-foreground: #2d2d2d;
+  --primary: #c5a059;
+  --primary-foreground: #ffffff;
+  --secondary: #f0ede4;
+  --secondary-foreground: #2d2d2d;
+  --muted: #f5f5f5;
+  --muted-foreground: #737373;
+  --accent: #f0ede4;
+  --accent-foreground: #2d2d2d;
+  --destructive: #ef4444;
+  --destructive-foreground: #ffffff;
+  --border: #e5e5e5;
+  --input: #e5e5e5;
+  --ring: #c5a059;
+  --radius: 1rem;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+/* Solar Pulse Animation */
+@keyframes solar-pulse {
+  0% {
+    transform: scale(1);
+    opacity: 0.6;
+  }
+
+  50% {
+    transform: scale(1.05);
+    opacity: 0.8;
+  }
+
+  100% {
+    transform: scale(1);
+    opacity: 0.6;
+  }
+}
+
+.solar-pulse {
+  animation: solar-pulse 6s ease-in-out infinite;
+}
+
+/* Mandala Rotation */
+@keyframes mandala-rotate {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.mandala-rotate {
+  animation: mandala-rotate 60s linear infinite;
+}
+
+.glass-card {
+  background-color: var(--color-arcane-card);
+  border: 1px solid var(--color-arcane-highlight);
+  border-radius: 12px;
+  box-shadow:
+    4px 4px 15px -5px rgba(0, 0, 0, 0.1),
+    inset 0 0 20px rgba(214, 206, 170, 0.3);
+  /* Subtle inner texture */
+  position: relative;
+  overflow: hidden;
+}
+
+/* Optional soft paper fold effect */
+.glass-card::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  border-width: 0 16px 16px 0;
+  border-style: solid;
+  border-color: transparent var(--color-arcane-highlight) transparent transparent;
+  display: block;
+  width: 0;
+  box-shadow: -2px -2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.pastel-shadow {
+  box-shadow: 0 10px 40px -10px rgba(255, 229, 217, 0.5);
+}
+
+/* Sacred Geometry Slow Spin */
+@keyframes spin-slow {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-spin-slow {
+  animation: spin-slow 20s linear infinite;
+}
+
+/* Scrollbar Utilities */
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.scrollbar-none::-webkit-scrollbar {
+  display: none;
+}
+
+.scrollbar-none {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Arcane Theme Utilities */
+.bg-arcane-main {
+  background-color: var(--color-arcane-parchment);
+}
+
+.noise-overlay {
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+  opacity: 0.05;
+}
+
+/* Custom Rounds */
+.rounded-22xl {
+  border-radius: 2.5rem;
+}
+
+.rounded-2xl {
+  border-radius: 1.5rem;
+}

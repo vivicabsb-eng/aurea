@@ -1,0 +1,16 @@
+{
+    "provider": "openrouter",
+    "model": "google/gemini-2.0-flash-001",
+    "temperature": 0.5,
+    "max_tokens": 500,
+    "skills": [
+        "google-calendar",
+        "todoist",
+        "baby-tracker",
+        "shared-tasks"
+    ],
+    "fallback": {
+        "provider": "openrouter",
+        "model": "google/gemini-2.0-flash-001"
+    }
+}

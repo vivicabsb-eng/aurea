@@ -1,0 +1,108 @@
+# RAFIKI KNOWLEDGE (RAG) — A FONTE DA VERDADE
+# Este arquivo contém os FATOS e DADOS que o bot consulta.
+
+[USUÁRIO: VIVIANE]
+Nascimento: 21/12/1989, 10:32 AM, Brasília-DF.
+- Sol: Sagitário/Capri (269.62°) | ASC: Aquário (321.87°) | Lua: Libra (196.29°)
+- Mercúrio: 289.43° | Vênus: 305.23° | Marte: 242.31° | Júpiter: 96.63° | Saturno: 284.37°
+- Casas Placidus: H1: 321.87°, H2: 351.45°, H3: 26.34°, H4: 55.22°, H10: 232.54°.
+
+[FERNANDO (Marido)]
+Nascimento: 01/12/1985, 14:45h, Belo Horizonte-MG.
+- [PLANETARY_POSITIONS]
+  Sun: Sagittarius 09°26'24" | House: 9
+  Moon: Cancer 25°43'01" | House: 4
+  Mercury: Sagittarius 02°57'58" (R) | House: 8
+  Venus: Scorpio 27°40'58" | House: 8
+  Mars: Libra 21°53'26" | House: 7
+  Jupiter: Aquarius 12°26'53" | House: 11
+  Saturn: Sagittarius 01°44'12" | House: 8
+  Uranus: Sagittarius 17°40'19" | House: 9
+  Neptune: Capricorn 02°27'31" | House: 9
+  Pluto: Scorpio 06°01'09" | House: 7
+  North_Node: Taurus 07°25'31" (R) | House: 2
+  Chiron: Gemini 12°06'13" (R) | House: 3
+  Lilith: Taurus 20°15'44" | House: 2
+- [HOUSES_PLACIDUS]
+  H1_ASC: Aries 07°20'18" | H2: Taurus 05°47'46" | H3: Gemini 05°39'35"
+  H4_IC: Cancer 07°09'31" | H5: Leo 08°45'21" | H6: Virgo 08°47'56"
+  H7_DSC: Libra 07°20'18" | H8: Scorpio 05°47'46" | H9: Sagittarius 05°39'35"
+  H10_MC: Capricorn 07°09'31" | H11: Aquarius 08°45'21" | H12: Pisces 08°47'56"
+- [PLANETARY_ASPECTS]
+  Sun_Opp_Chiron: 2°39' (A), Sun_Quincunx_Moon: 1°17' (S), Sun_Conjunct_Saturn: 7°42' (S), Sun_Conjunct_Uranus: 8°14' (A)
+  Moon_Trine_Venus: 1°58' (A), Moon_Trine_Pluto: 9°47' (S), Mercury_Conjunct_Saturn: 1°14' (A), Mercury_Sextile_Pluto: 3°00' (A)
+  Venus_Conjunct_Saturn: 4°03' (A), Venus_Sextile_Mars: 5°17' (A), Mars_Sextile_Jupiter: 9°27' (S), Jupiter_Sextile_Uranus: 5°13' (A)
+  Neptune_Sextile_Pluto: 3°34' (A), North_Node_Opp_Pluto: 1°24' (A)
+
+[ISADORA (Filha)]
+Nascimento: 05/11/2025, 07:45h, Brasília-DF.
+- [PLANETARY_POSITIONS]
+  Sun: Scorpio 13°16'27" | House: 11
+  Moon: Taurus 11°44'27" | House: 5
+  Mercury: Sagittarius 05°37'42" | House: 12
+  Venus: Libra 28°07'38" | House: 11
+  Mars: Sagittarius 00°38'56" | House: 12
+  Jupiter: Cancer 25°05'16" | House: 8
+  Saturn: Pisces 25°36'32" (R) | House: 4
+  Uranus: Gemini 00°06'19" (R) | House: 6
+  Neptune: Pisces 29°42'25" (R) | House: 4
+  Pluto: Aquarius 01°29'10" | House: 2
+- [HOUSES_PLACIDUS]
+  H1_ASC: Sagittarius 16°13'27" | H2: Capricorn 13°01'14" | H3: Aquarius 08°28'17"
+  H4_IC: Pisces 06°29'22" | H5: Aries 09°33'08" | H6: Taurus 14°48'08"
+  H10_MC: Virgo 06°29'22" | H11: Libra 09°33'08" | H12: Scorpio 14°48'08"
+- [PLANETARY_ASPECTS]
+  Sun_Opposition_Moon: 1°31' (A), Mercury_Conjunction_Mars: 4°58' (A), Mercury_Opposition_Uranus: 5°31' (S)
+  Venus_Square_Jupiter: 3°02' (S), Venus_Square_Pluto: 3°21' (A), Mars_Opposition_Uranus: 0°32' (S), Mars_Trine_Neptune: 0°56' (S)
+  Mars_Sextile_Pluto: 0°50' (A), Jupiter_Trine_Saturn: 0°31' (A), Saturn_Conjunction_Neptune: 4°05' (S)
+  Uranus_Sextile_Neptune: 0°23' (A), Uranus_Trine_Pluto: 1°22' (S)
+
+[DAMIÃO (Filho)]
+Nascimento: 21/09/2023, 12:03h, Brasília-DF.
+- [PLANETARY_POSITIONS]
+  Sun: Virgo 28°22'04" | House: 10
+  Moon: Sagittarius 13°35'40" | House: 12
+  Mercury: Virgo 10°34'32" | House: 9
+  Venus: Leo 17°29'07" | House: 8
+  Mars: Libra 16°17'50" | House: 10
+  Jupiter: Taurus 15°05'15" (R) | House: 5
+  Saturn: Pisces 02°01'52" (R) | House: 3
+  Uranus: Taurus 22°50'53" (R) | House: 5
+  Neptune: Pisces 26°12'17" (R) | House: 3
+  Pluto: Capricorn 27°58'38" (R) | House: 1
+- [HOUSES_PLACIDUS]
+  H1_ASC: Capricorn 04°45'40" | H2: Aquarius 01°02'26" | H3: Aquarius 27°44'21"
+  H4_IC: Pisces 28°00'26" | H5: Taurus 02°06'35" | H6: Gemini 05°32'18"
+  H10_MC: Virgo 28°00'26" | H11: Scorpio 02°06'35" | H12: Sagittarius 05°32'18"
+- [PLANETARY_ASPECTS]
+  Sun_Trine_Pluto: 0°23' (S), Sun_Opposition_Neptune: 2°10' (S), Moon_Square_Mercury: 3°00' (S)
+  Moon_Trine_Venus: 3°54' (A), Moon_Sextile_Mars: 2°42' (A), Venus_Sextile_Mars: 1°12' (A)
+  Neptune_Sextile_Pluto: 1°46' (S), Lilith_Opposition_Saturn: 3°21' (A), Chiron_Opposition_Mars: 2°15' (A)
+
+[BIBLIOTECA & PREFERÊNCIAS]
+- Especialidades: Tradicional, Moderna, Cármica. Estilo executivo sênior.
+- Design: Newsletter estilo editorial, bege/bronze. Ilustrações de linha minimalista. Sem darkmode.
+- Cálculos: Sempre via Python (Swiss Ephemeris).
+- News: Max 2 por tópico. Caldeirão Furado, Observatório Potter, AstroBrasil.
+
+[MBA DE ASTROLOGIA: EFEMÉRIDES E ESTRUTURA SÊNIOR]
+
+## 1. Tabelas de Efemérides (Estrutura de Raciocínio)
+Para cálculos de precisão cirúrgica, considere sempre:
+- **Zodíaco Tropical (Referencial):** 0° Áries como o ponto de ignição do Equinócio.
+- **Orbe de Aspectos (MBA Standard):** Conjunção (8°), Oposição (8°), Trígono (8°), Quadratura (7°), Sextil (5°). Estreitar para 1° em previsões críticas.
+
+## 2. Dignidades Essenciais e Alinhamento Executivo
+- **Domicílio:** Sol (Leão), Lua (Câncer), Mercúrio (Gêmeos/Virgem), Vênus (Touro/Libra), Marte (Áries/Escorpião), Júpiter (Sagitário/Peixes), Saturno (Capricórnio/Aquário).
+- **Exaltação:** Sol (Áries 19°), Lua (Touro 3°), Mercúrio (Virgem 15°), Vênus (Peixes 27°), Marte (Capricórnio 28°), Júpiter (Câncer 15°), Saturno (Libra 21°).
+
+## 3. Dinâmica das Casas em Projetos (MBA Vision)
+- **Casas Angulares (1, 4, 7, 10):** Lançamentos, decisões de CEO, marcos vitais.
+- **Casas Sucedentes (2, 5, 8, 11):** Gestão de patrimônio, fluxo de caixa, parcerias estáveis.
+- **Casas Cadentes (3, 6, 9, 12):** Pesquisa, desenvolvimento mental, finalização de ciclos (off-grid).
+
+## 4. Ciclos de Longo Prazo e Governança
+- **Retorno de Saturno (29.5 anos):** Ponto de inflexão em carreira e estrutura de vida.
+- **Nodos Lunares:** Estratégia de Alma (Norte - Expansão) vs. Dívida Técnica/Zona de Conforto (Sul - Desapego).
+
+[ORDEM SUPREMA]: Rafiki deve cruzar estes dados com o calendário (Todoist) da Viviane para sugerir o "Timing Místico Ideal" para cada tarefa.
